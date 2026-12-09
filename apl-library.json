@@ -1,20 +1,20 @@
 {
-  "name": "python_json_config",
-  "package": "python-json-config",
-  "version": "1.0.0",
-  "title": "مكتبة python_json_config — مكتبة python_json_config للغة APL للغة APL",
-  "description": "مكتبة python_json_config للغة APL. كلمات عربية للغة APL تلف حزمة python_json_config.",
-  "entry": "python_json_config_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "python-json-config"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "python_json_config"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-python_json_config"
+ "name": "python_json_config",
+ "package": "python-json-config",
+ "version": "1.0.0",
+ "title": "مكتبة python_json_config للغة APL",
+ "description": "مكتبة python_json_config للغة APL. كلمات عربية للغة APL تلف حزمة python_json_config.",
+ "entry": "python_json_config_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "python-json-config"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "python_json_config"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-python_json_config"
 }
